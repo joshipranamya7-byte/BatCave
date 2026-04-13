@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE Department — NEXUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">CSE</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-text" id="loaderText">INITIALIZING SYSTEM...</div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">NEXUS<span class="logo-accent">CSE</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#faculty" class="nav-link" data-section="faculty">Faculty</a></li>
+        <li><a href="#students" class="nav-link" data-section="students">Students</a></li>
+        <li><a href="#resources" class="nav-link" data-section="resources">Resources</a></li>
+        <li><a href="#announcements" class="nav-link" data-section="announcements">Notices</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="nav-cta" onclick="scrollToSection('contact')">Connect →</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Animated grid background -->
+    <div class="hero-grid"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <!-- Scanlines overlay -->
+    <div class="scanlines"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Department of Computer Science &amp; Engineering
+      </div>
+      <h1 class="hero-title reveal-up delay-1">
+        <span class="title-line">FORGE THE</span>
+        <span class="title-line accent-line">FUTURE.</span>
+        <span class="title-line">BUILD LEGACY.</span>
+      </h1>
+      <p class="hero-subtitle reveal-up delay-2">
+        Where algorithms meet ambition. A department engineered for brilliance —
+        shaping the minds that will define tomorrow's digital world.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <button class="btn-primary" onclick="scrollToSection('about')">
+          <span>Explore Department</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-ghost" onclick="scrollToSection('resources')">
+          <span>Access Resources</span>
+        </button>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat-item">
+          <span class="stat-num" data-target="24">0</span>
+          <span class="stat-label">Faculty Members</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="480">0</span>
+          <span class="stat-label">Active Students</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Placement Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">Research Labs</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label reveal-up">/ ABOUT THE DEPARTMENT</div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <h2 class="section-title">
+            Engineering<br/>
+            <span class="gradient-text">Brilliance</span><br/>
+            Since 1998
+          </h2>
+          <p class="about-desc">
+            The Department of Computer Science & Engineering stands at the frontier of innovation.
+            We don't just teach code — we architect critical thinkers, problem solvers, and industry leaders.
+          </p>
+          <p class="about-desc">
+            From foundational algorithms to cutting-edge AI research, our curriculum is built
+            to prepare students for the challenges of a rapidly evolving digital landscape.
+          </p>
+          <div class="about-features">
+            <div class="feature-tag">🧠 AI & Machine Learning</div>
+            <div class="feature-tag">⚙️ Systems & Networks</div>
+            <div class="feature-tag">🔐 Cybersecurity</div>
+            <div class="feature-tag">☁️ Cloud Computing</div>
+            <div class="feature-tag">📊 Data Science</div>
+            <div class="feature-tag">🤖 Robotics</div>
+          </div>
+        </div>
+        <div class="about-visual reveal-right">
+          <div class="about-card-stack">
+            <div class="a-card a-card-1">
+              <div class="a-card-icon">🏆</div>
+              <div class="a-card-title">NAAC A++ Accredited</div>
+              <div class="a-card-sub">National Assessment & Accreditation</div>
+            </div>
+            <div class="a-card a-card-2">
+              <div class="a-card-icon">🔬</div>
+              <div class="a-card-title">12 Active Research Labs</div>
+              <div class="a-card-sub">Funded by DRDO, ISRO & DST</div>
+            </div>
+            <div class="a-card a-card-3">
+              <div class="a-card-icon">🌐</div>
+              <div class="a-card-title">Global Collaborations</div>
+              <div class="a-card-sub">MIT, IIT Bombay, NUS Singapore</div>
+            </div>
+            <div class="a-card a-card-4">
+              <div class="a-card-icon">💼</div>
+              <div class="a-card-title">Top Recruiters</div>
+              <div class="a-card-sub">Google, Microsoft, FAANG & beyond</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FACULTY ===== -->
+  <section class="section section-alt" id="faculty">
+    <div class="container">
+      <div class="section-label reveal-up">/ FACULTY</div>
+      <h2 class="section-title centered reveal-up delay-1">Meet the <span class="gradient-text">Architects</span></h2>
+      <p class="section-sub reveal-up delay-2">Researchers, mentors, and innovators shaping the next generation of engineers.</p>
+
+      <div class="faculty-grid">
+
+        <div class="faculty-card reveal-up delay-1">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">DR</div>
+          </div>
+          <div class="faculty-info">
+            <div class="faculty-badge">HOD</div>
+            <h3 class="faculty-name">Dr. Ramesh Nair</h3>
+            <p class="faculty-role">Professor & Head of Department</p>
+            <p class="faculty-spec">Specialization: Distributed Systems, Cloud Computing</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-card reveal-up delay-2">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">PS</div>
+          </div>
+          <div class="faculty-info">
+            <div class="faculty-badge faculty-badge-blue">Research Lead</div>
+            <h3 class="faculty-name">Dr. Priya Sharma</h3>
+            <p class="faculty-role">Associate Professor</p>
+            <p class="faculty-spec">Specialization: Machine Learning, NLP</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-card reveal-up delay-3">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">AK</div>
+          </div>
+          <div class="faculty-info">
+            <div class="faculty-badge faculty-badge-cyan">Senior Faculty</div>
+            <h3 class="faculty-name">Prof. Arjun Kumar</h3>
+            <p class="faculty-role">Associate Professor</p>
+            <p class="faculty-spec">Specialization: Computer Networks, IoT</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-card reveal-up delay-4">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">SM</div>
+          </div>
+          <div class="faculty-info">
+            <h3 class="faculty-name">Dr. Sneha Mehta</h3>
+            <p class="faculty-role">Assistant Professor</p>
+            <p class="faculty-spec">Specialization: Cybersecurity, Cryptography</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-card reveal-up delay-1">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">VR</div>
+          </div>
+          <div class="faculty-info">
+            <h3 class="faculty-name">Prof. Vikram Rao</h3>
+            <p class="faculty-role">Assistant Professor</p>
+            <p class="faculty-spec">Specialization: Data Structures, Algorithms</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faculty-card reveal-up delay-2">
+          <div class="faculty-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-placeholder">AP</div>
+          </div>
+          <div class="faculty-info">
+            <h3 class="faculty-name">Dr. Anita Pillai</h3>
+            <p class="faculty-role">Assistant Professor</p>
+            <p class="faculty-spec">Specialization: Computer Vision, Deep Learning</p>
+            <div class="faculty-links">
+              <a href="#" class="flink">📧 Email</a>
+              <a href="#" class="flink">🔗 Scholar</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STUDENTS / BATCHES ===== -->
+  <section class="section" id="students">
+    <div class="container">
+      <div class="section-label reveal-up">/ STUDENT BATCHES</div>
+      <h2 class="section-title centered reveal-up delay-1">The <span class="gradient-text">Generations</span></h2>
+      <p class="section-sub reveal-up delay-2">Four years. Endless possibilities. Select your batch to explore profiles, projects and achievements.</p>
+
+      <div class="batch-tabs reveal-up delay-3">
+        <button class="batch-tab active" data-batch="2024">2024 – 2028</button>
+        <button class="batch-tab" data-batch="2023">2023 – 2027</button>
+        <button class="batch-tab" data-batch="2022">2022 – 2026</button>
+        <button class="batch-tab" data-batch="2021">2021 – 2025</button>
+      </div>
+
+      <div class="batch-content" id="batchContent">
+        <!-- 2024-2028 Batch -->
+        <div class="batch-panel active" data-panel="2024">
+          <div class="batch-header">
+            <div class="batch-info">
+              <span class="batch-year">Batch 2024–2028</span>
+              <span class="batch-count">120 Students • Year 1</span>
+            </div>
+            <div class="batch-progress">
+              <span>Progress: Semester 2</span>
+              <div class="progress-bar"><div class="progress-fill" style="width: 25%"></div></div>
+            </div>
+          </div>
+          <div class="students-grid">
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #7c3aed">AA</div>
+              <div class="stu-info">
+                <span class="stu-name">Aditya Ahuja</span>
+                <span class="stu-roll">CSE/24/001</span>
+              </div>
+              <div class="stu-tag">DSA Enthusiast</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #06b6d4">PR</div>
+              <div class="stu-info">
+                <span class="stu-name">Prisha Reddy</span>
+                <span class="stu-roll">CSE/24/002</span>
+              </div>
+              <div class="stu-tag">ML Explorer</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #10b981">KM</div>
+              <div class="stu-info">
+                <span class="stu-name">Karan Malhotra</span>
+                <span class="stu-roll">CSE/24/003</span>
+              </div>
+              <div class="stu-tag">Web Dev</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #f59e0b">NS</div>
+              <div class="stu-info">
+                <span class="stu-name">Nidhi Singh</span>
+                <span class="stu-roll">CSE/24/004</span>
+              </div>
+              <div class="stu-tag">Cloud Native</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #ef4444">RG</div>
+              <div class="stu-info">
+                <span class="stu-name">Rohan Gupta</span>
+                <span class="stu-roll">CSE/24/005</span>
+              </div>
+              <div class="stu-tag">Security</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #8b5cf6">DK</div>
+              <div class="stu-info">
+                <span class="stu-name">Divya Kapoor</span>
+                <span class="stu-roll">CSE/24/006</span>
+              </div>
+              <div class="stu-tag">AI Research</div>
+            </div>
+          </div>
+          <button class="btn-ghost centered-btn">View All 120 Students →</button>
+        </div>
+
+        <!-- 2023-2027 Batch -->
+        <div class="batch-panel" data-panel="2023">
+          <div class="batch-header">
+            <div class="batch-info">
+              <span class="batch-year">Batch 2023–2027</span>
+              <span class="batch-count">118 Students • Year 2</span>
+            </div>
+            <div class="batch-progress">
+              <span>Progress: Semester 4</span>
+              <div class="progress-bar"><div class="progress-fill" style="width: 50%"></div></div>
+            </div>
+          </div>
+          <div class="students-grid">
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #3b82f6">ST</div>
+              <div class="stu-info"><span class="stu-name">Sanya Trivedi</span><span class="stu-roll">CSE/23/001</span></div>
+              <div class="stu-tag">Competitive Coder</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #ec4899">MJ</div>
+              <div class="stu-info"><span class="stu-name">Mihir Joshi</span><span class="stu-roll">CSE/23/002</span></div>
+              <div class="stu-tag">DevOps</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #14b8a6">LA</div>
+              <div class="stu-info"><span class="stu-name">Leila Ahmed</span><span class="stu-roll">CSE/23/003</span></div>
+              <div class="stu-tag">Full-Stack</div>
+            </div>
+          </div>
+          <button class="btn-ghost centered-btn">View All 118 Students →</button>
+        </div>
+
+        <!-- 2022-2026 -->
+        <div class="batch-panel" data-panel="2022">
+          <div class="batch-header">
+            <div class="batch-info">
+              <span class="batch-year">Batch 2022–2026</span>
+              <span class="batch-count">122 Students • Year 3</span>
+            </div>
+            <div class="batch-progress">
+              <span>Progress: Semester 6</span>
+              <div class="progress-bar"><div class="progress-fill" style="width: 75%"></div></div>
+            </div>
+          </div>
+          <div class="students-grid">
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #f97316">HV</div>
+              <div class="stu-info"><span class="stu-name">Harsh Verma</span><span class="stu-roll">CSE/22/001</span></div>
+              <div class="stu-tag">Blockchain</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #84cc16">IP</div>
+              <div class="stu-info"><span class="stu-name">Isha Patil</span><span class="stu-roll">CSE/22/002</span></div>
+              <div class="stu-tag">Research Scholar</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #a855f7">RB</div>
+              <div class="stu-info"><span class="stu-name">Rahul Bose</span><span class="stu-roll">CSE/22/003</span></div>
+              <div class="stu-tag">Systems Prog</div>
+            </div>
+          </div>
+          <button class="btn-ghost centered-btn">View All 122 Students →</button>
+        </div>
+
+        <!-- 2021-2025 -->
+        <div class="batch-panel" data-panel="2021">
+          <div class="batch-header">
+            <div class="batch-info">
+              <span class="batch-year">Batch 2021–2025</span>
+              <span class="batch-count">115 Students • Year 4</span>
+            </div>
+            <div class="batch-progress">
+              <span>Progress: Semester 8</span>
+              <div class="progress-bar"><div class="progress-fill" style="width: 95%"></div></div>
+            </div>
+          </div>
+          <div class="students-grid">
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #06b6d4">AN</div>
+              <div class="stu-info"><span class="stu-name">Ananya Nair</span><span class="stu-roll">CSE/21/001</span></div>
+              <div class="stu-tag">Google Intern</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #10b981">SK</div>
+              <div class="stu-info"><span class="stu-name">Sahil Khanna</span><span class="stu-roll">CSE/21/002</span></div>
+              <div class="stu-tag">Microsoft SWE</div>
+            </div>
+            <div class="student-card">
+              <div class="stu-avatar" style="--av-color: #f43f5e">VM</div>
+              <div class="stu-info"><span class="stu-name">Varsha Menon</span><span class="stu-roll">CSE/21/003</span></div>
+              <div class="stu-tag">Research PhD</div>
+            </div>
+          </div>
+          <button class="btn-ghost centered-btn">View All 115 Students →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESOURCES ===== -->
+  <section class="section section-alt" id="resources">
+    <div class="container">
+      <div class="section-label reveal-up">/ RESOURCES</div>
+      <h2 class="section-title centered reveal-up delay-1">Knowledge <span class="gradient-text">Vault</span></h2>
+      <p class="section-sub reveal-up delay-2">Curated academic resources, notes, and study materials. Access anytime, anywhere.</p>
+
+      <div class="resources-filter reveal-up delay-3">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="notes">Notes</button>
+        <button class="filter-btn" data-filter="lab">Lab Manuals</button>
+        <button class="filter-btn" data-filter="past">Past Papers</button>
+        <button class="filter-btn" data-filter="ref">References</button>
+      </div>
+
+      <div class="resources-grid reveal-up delay-4">
+
+        <div class="resource-card" data-type="notes">
+          <div class="resource-icon">📘</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type">Notes</span>
+              <span class="resource-sem">Sem 4</span>
+            </div>
+            <h3 class="resource-title">Data Structures & Algorithms</h3>
+            <p class="resource-desc">Complete lecture notes covering arrays, trees, graphs and dynamic programming.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 2.4 MB • PDF</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-card" data-type="notes">
+          <div class="resource-icon">🧠</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type">Notes</span>
+              <span class="resource-sem">Sem 6</span>
+            </div>
+            <h3 class="resource-title">Machine Learning Fundamentals</h3>
+            <p class="resource-desc">From linear regression to neural networks — complete semester coverage.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 5.1 MB • PDF</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-card" data-type="lab">
+          <div class="resource-icon">⚙️</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type resource-lab">Lab Manual</span>
+              <span class="resource-sem">Sem 3</span>
+            </div>
+            <h3 class="resource-title">Operating Systems Lab</h3>
+            <p class="resource-desc">Shell scripting, process management and file system experiments.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 1.8 MB • PDF</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-card" data-type="past">
+          <div class="resource-icon">📝</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type resource-past">Past Papers</span>
+              <span class="resource-sem">2019–2024</span>
+            </div>
+            <h3 class="resource-title">DBMS Previous Year Papers</h3>
+            <p class="resource-desc">5 years of university examination papers with model answers.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 3.2 MB • ZIP</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-card" data-type="ref">
+          <div class="resource-icon">🌐</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type resource-ref">Reference</span>
+              <span class="resource-sem">All Sems</span>
+            </div>
+            <h3 class="resource-title">Computer Networks — Tanenbaum</h3>
+            <p class="resource-desc">5th edition reference guide used across networking courses.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 8.7 MB • PDF</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="resource-card" data-type="lab">
+          <div class="resource-icon">🔐</div>
+          <div class="resource-content">
+            <div class="resource-meta">
+              <span class="resource-type resource-lab">Lab Manual</span>
+              <span class="resource-sem">Sem 7</span>
+            </div>
+            <h3 class="resource-title">Network Security Lab</h3>
+            <p class="resource-desc">Penetration testing, encryption tools and firewall configuration.</p>
+            <div class="resource-footer">
+              <span class="resource-size">📄 2.1 MB • PDF</span>
+              <a href="#" class="resource-download">↓ Download</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANNOUNCEMENTS ===== -->
+  <section class="section" id="announcements">
+    <div class="container">
+      <div class="section-label reveal-up">/ ANNOUNCEMENTS</div>
+      <h2 class="section-title centered reveal-up delay-1">Latest <span class="gradient-text">Notices</span></h2>
+
+      <div class="announcements-layout">
+        <div class="announcements-list reveal-left">
+
+          <div class="notice-card notice-urgent">
+            <div class="notice-indicator urgent"></div>
+            <div class="notice-body">
+              <div class="notice-meta">
+                <span class="notice-badge urgent-badge">URGENT</span>
+                <span class="notice-date">Apr 13, 2026</span>
+              </div>
+              <h3 class="notice-title">End Semester Examination Timetable Released</h3>
+              <p class="notice-desc">The timetable for End Semester Examinations (May 2026) has been published. All students must download the hall ticket by April 30.</p>
+              <a href="#" class="notice-link">View Details →</a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <div class="notice-indicator normal"></div>
+            <div class="notice-body">
+              <div class="notice-meta">
+                <span class="notice-badge">PLACEMENT</span>
+                <span class="notice-date">Apr 10, 2026</span>
+              </div>
+              <h3 class="notice-title">Google Pre-Placement Drive — Registration Open</h3>
+              <p class="notice-desc">Final year students eligible for Google's pre-placement drive can register via the placement portal before April 18, 2026.</p>
+              <a href="#" class="notice-link">Register Now →</a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <div class="notice-indicator normal"></div>
+            <div class="notice-body">
+              <div class="notice-meta">
+                <span class="notice-badge blue-badge">WORKSHOP</span>
+                <span class="notice-date">Apr 8, 2026</span>
+              </div>
+              <h3 class="notice-title">2-Day Workshop on Generative AI & Prompt Engineering</h3>
+              <p class="notice-desc">An industry-led workshop on LLMs and GenAI applications. Open to all students. Limited seats — first come, first served.</p>
+              <a href="#" class="notice-link">Enroll →</a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <div class="notice-indicator normal"></div>
+            <div class="notice-body">
+              <div class="notice-meta">
+                <span class="notice-badge cyan-badge">RESULT</span>
+                <span class="notice-date">Apr 5, 2026</span>
+              </div>
+              <h3 class="notice-title">Semester 4 Internal Assessment Results Declared</h3>
+              <p class="notice-desc">Internal assessment marks for Semester 4 (2023–2027 batch) are now available on the student portal.</p>
+              <a href="#" class="notice-link">Check Results →</a>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <div class="notice-indicator normal"></div>
+            <div class="notice-body">
+              <div class="notice-meta">
+                <span class="notice-badge green-badge">RESEARCH</span>
+                <span class="notice-date">Apr 1, 2026</span>
+              </div>
+              <h3 class="notice-title">Research Paper Submission Deadline Extended</h3>
+              <p class="notice-desc">Deadline for the National Conference on AI & Emerging Technologies (NCAET 2026) has been extended to April 25.</p>
+              <a href="#" class="notice-link">Submit Paper →</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="announcements-sidebar reveal-right">
+          <div class="sidebar-widget">
+            <h3 class="widget-title">📅 Academic Calendar</h3>
+            <div class="calendar-item">
+              <span class="cal-date">Apr 15</span>
+              <span class="cal-event">Mid-Term Submission Deadline</span>
+            </div>
+            <div class="calendar-item">
+              <span class="cal-date">Apr 20</span>
+              <span class="cal-event">Internship Orientation Day</span>
+            </div>
+            <div class="calendar-item">
+              <span class="cal-date">May 2</span>
+              <span class="cal-event">End Sem Exams Begin</span>
+            </div>
+            <div class="calendar-item">
+              <span class="cal-date">May 20</span>
+              <span class="cal-event">Summer Vacation Starts</span>
+            </div>
+            <div class="calendar-item">
+              <span class="cal-date">Jul 15</span>
+              <span class="cal-event">New Semester Begins</span>
+            </div>
+          </div>
+
+          <div class="sidebar-widget">
+            <h3 class="widget-title">⚡ Quick Links</h3>
+            <a href="#" class="quick-link">🎓 Student Portal</a>
+            <a href="#" class="quick-link">📋 Attendance System</a>
+            <a href="#" class="quick-link">📚 Library Catalog</a>
+            <a href="#" class="quick-link">💼 Placement Cell</a>
+            <a href="#" class="quick-link">🔬 Research Gate</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">/ CONTACT</div>
+      <h2 class="section-title centered reveal-up delay-1">Get in <span class="gradient-text">Touch</span></h2>
+      <p class="section-sub reveal-up delay-2">Reach out to the department for queries, collaborations, or admissions.</p>
+
+      <div class="contact-layout">
+        <div class="contact-info reveal-left">
+          <div class="contact-block">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>CSE Block, 3rd Floor<br/>Main Campus, Tech University<br/>Mumbai, Maharashtra 400001</p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 22 1234 5678<br/>Mon – Sat, 9 AM – 5 PM</p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>cse@techuniversity.edu.in<br/>hod.cse@techuniversity.edu.in</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="social-btn">LinkedIn</a>
+            <a href="#" class="social-btn">GitHub</a>
+            <a href="#" class="social-btn">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option value="">Select a topic</option>
+              <option>Academic Query</option>
+              <option>Placement Inquiry</option>
+              <option>Research Collaboration</option>
+              <option>Admissions</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Describe your query in detail..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom: 1rem;">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">NEXUS<span class="logo-accent">CSE</span></span>
+          </div>
+          <p>Department of Computer Science &amp; Engineering<br/>Tech University, Mumbai</p>
+          <p class="footer-estd">Established 1998 · NAAC A++</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Nav</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#faculty">Faculty</a>
+          <a href="#students">Students</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Resources</h4>
+          <a href="#resources">Study Material</a>
+          <a href="#announcements">Notices</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Alumni Portal</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub Org</a>
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NEXUS CSE Department. Built with 💜 by students, for students.</p>
+        <p class="footer-credit">Designed for excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <span id="toastMsg">✓ Message sent successfully!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
